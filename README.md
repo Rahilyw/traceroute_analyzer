@@ -140,6 +140,11 @@ The `samples/` directory contains 14 captures used during development:
 
 ---
 
-## License
+## Context
 
-MIT
+Built as part of **CSc 361: Computer Communications and Networks** at the University of Victoria (Spring 2026).
+
+⚠️ Academic Integrity Notice
+
+- This repository is maintained for portfolio and educational purposes only. If you are currently enrolled in CSc 361 at the University of Victoria or a similar Networks course, please note that using this code in your own assignments may constitute a violation of Academic Integrity policies.
+---
